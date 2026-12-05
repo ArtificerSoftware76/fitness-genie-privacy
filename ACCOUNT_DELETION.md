@@ -15,7 +15,7 @@ We process verified requests as promptly as reasonably possible and as required 
 ## What deletion does and does not remove
 
 - We delete the Fitness Genie account held by our sign-in provider and the app data stored on the device where you delete the account.
-- If you use Fitness Genie on other devices, remove the app data there too by signing out and uninstalling the app. Fitness Genie cannot remotely erase files stored only on a device that is offline.
+- If you use Fitness Genie on other devices, uninstall the app or clear its storage on each device. Signing out alone does not remove locally stored records. Fitness Genie cannot remotely erase files stored only on a device that is offline.
 - Videos already uploaded to your own Google Drive remain in that Drive. Delete them there if you no longer want them.
 - PDFs or other files you exported or shared outside Fitness Genie are held by the destination or recipient; manage those copies with that service or recipient.
 - Apple App Store and Google Play transaction records, and purchase-related records held by RevenueCat, are handled by those providers under their own policies. Account deletion does not issue a refund. A one-time purchase may need to be restored in the store if you later use a different Fitness Genie account.
