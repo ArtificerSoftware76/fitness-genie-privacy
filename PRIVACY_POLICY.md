@@ -77,6 +77,8 @@ We use service providers and technical safeguards intended to protect informatio
 
 We retain account information while an account is active. You can delete your account in the app or request deletion by email. We remove the Fitness Genie account and data under our control as described in the [account-deletion instructions](ACCOUNT_DELETION.md). Some purchase, security, or legal-compliance records may remain with the relevant providers where required or permitted by law. Files exported or stored in your own Google Drive are not deleted by Fitness Genie.
 
+Because client and workout records are stored locally, deleting an account on one device cannot remotely erase local copies on another device that is offline. Uninstall Fitness Genie or clear its app storage on each other device to remove those copies; signing out alone does not remove them.
+
 ## Account deletion and privacy requests
 
 To delete your account, open **Settings → Delete account** in Fitness Genie. If you cannot use the app, follow the [web account-deletion instructions](ACCOUNT_DELETION.md) to email us. You may also contact us about access, correction, or other privacy requests at [acromartie@awakenedfitness.com](mailto:acromartie@awakenedfitness.com).
