@@ -1,6 +1,6 @@
 # Fitness Genie Privacy Policy
 
-**Last updated: December 5, 2026**
+**Last updated: December 26, 2026**
 
 > This policy is a general information document, not legal advice. Awakened Fitness, LLC should have it reviewed by a qualified privacy attorney before relying on it.
 
@@ -22,6 +22,8 @@ When you create an account or sign in, our authentication provider, Clerk, proce
 ### Client, exercise, and workout information
 
 The app stores client names, contact details, goals, notes, client photos, exercise information, workout plans, workout notes, and company logos in the app’s storage on your device. These records are not normally uploaded to Fitness Genie’s servers.
+
+Your device may offer contact AutoFill suggestions when you enter client details. Fitness Genie does not request access to your contacts list; it receives only the text you choose to insert and stores it with the client record on your device.
 
 If you create a PDF or use your device’s share or save features, the PDF may contain client and workout information. The device, destination service, or person you share it with will then handle its copy.
 
