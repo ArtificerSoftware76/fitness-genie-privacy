@@ -1,9 +1,9 @@
-# Fitness Genie legal information
+# Fitness Genie legal and support pages
 
-This public repository contains Fitness Genie’s privacy, account-deletion, and service terms.
+This repository contains the public legal and support pages for Fitness Genie. GitHub Pages serves the site from the `main` branch root.
 
-- [Privacy Policy](PRIVACY_POLICY.md)
-- [Request account deletion](ACCOUNT_DELETION.md)
-- [Terms of Service](TERMS_OF_SERVICE.md)
+- Privacy Policy: https://artificersoftware76.github.io/fitness-genie-privacy/privacy/
+- Terms of Service: https://artificersoftware76.github.io/fitness-genie-privacy/terms/
+- Support and app-data instructions: https://artificersoftware76.github.io/fitness-genie-privacy/support/
 
-Fitness Genie is operated by Awakened Fitness, LLC.
+The Markdown documents at the repository root and the HTML pages under `privacy/`, `terms/`, and `support/` must be updated together. GitHub Pages serves the HTML files; editing a Markdown file alone does not republish the corresponding page. The Fitness Genie app repository keeps a local mirror in its `privacy-policy/` directory.

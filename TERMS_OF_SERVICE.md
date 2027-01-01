@@ -1,20 +1,22 @@
 # Fitness Genie Terms of Service
 
-**Effective date: December 5, 2026**
+**Effective date: January 1, 2027**
 
 > This document is a general information template, not legal advice. Consult a qualified attorney before relying on it, especially for the arbitration, fitness, and liability provisions.
 
-These Terms of Service (“Terms”) are an agreement between you and **Awakened Fitness, LLC** (“Awakened Fitness,” “we,” “us,” or “our”) for your use of the Fitness Genie mobile app and related exercise-video service (the “Service”). By creating an account or using the Service, you agree to these Terms.
+These Terms of Service (“Terms”) are an agreement between you and **Awakened Fitness, LLC** (“Awakened Fitness,” “we,” “us,” or “our”) for your use of the Fitness Genie mobile app and related exercise-video service (the “Service”). By installing, opening, or using the Service, you agree to these Terms.
 
 ## 1. The Service
 
-Fitness Genie helps trainers and individual users organize exercises, create workouts, record or link exercise videos, and prepare workout PDFs. The Service includes a shared exercise-video library; some videos may require a one-time purchase.
+Fitness Genie helps trainers and individual users organize exercises, create workouts, record or link exercise videos, and prepare workout PDFs. The app is a free download. It includes ten factory exercises and allows up to ten user-created exercises without a purchase. A one-time purchase can remove the user-created exercise limit. A full-library purchase includes full functionality and 200 additional exercises.
+
+On first use, you can connect Google Drive or choose Exploration mode and connect Drive later. Exploration mode lets you use the app and build workouts without Drive; video recording, uploading, and Drive links stay disabled until Drive is connected.
 
 Fitness Genie is a planning and content tool. It does not evaluate a person’s health, diagnose or treat a condition, or provide medical advice.
 
-## 2. Accounts and age
+## 2. Eligibility and Google Drive
 
-You must be at least 13 years old to create a Fitness Genie account. You agree to provide accurate account information, protect your sign-in credentials, and promptly tell us if you believe your account has been accessed without permission.
+You must be at least 13 years old to use the Service. Fitness Genie does not have a separate app login. If you choose to connect Google Drive, Google handles sign-in and authorization. You are responsible for securing your Google account and following Google’s terms.
 
 If you use the Service for clients, you are responsible for your client relationships and for having the rights, permissions, and authority needed to enter or share their information. This includes obtaining any parent or guardian permission required for information about a client under 18.
 
@@ -45,29 +47,29 @@ We may restrict or suspend access if reasonably necessary to protect users, the 
 
 ## 6. Fitness Genie materials and video access
 
-Awakened Fitness or its licensors own or license the Fitness Genie name, branding, software, exercise catalog, and shared-library videos. We grant you a limited, personal, non-transferable right to use the Service for its intended training purposes while your account and any required purchase access remain active.
+Awakened Fitness or its licensors own or license the Fitness Genie name, branding, software, exercise catalog, and shared-library videos. We grant you a limited, personal, non-transferable right to use the Service for its intended training purposes. Access to paid shared-library videos requires the applicable active purchase entitlement.
 
 The shared-library videos are licensed for use through Fitness Genie. A paid library unlock does not transfer ownership of the videos or give you permission to copy or distribute them outside the Service.
 
 ## 7. Purchases and refunds
 
-Fitness Genie may offer a one-time, non-renewing unlock for additional shared exercise videos. The price shown by Apple App Store or Google Play at checkout controls and may vary by location, taxes, or store settings. A one-time purchase does not automatically renew.
+The app is free to download and includes ten factory exercises and up to ten user-created exercises. A one-time $1.99 US Full Functionality purchase removes the user-created exercise limit. A one-time $39.99 US Full Library purchase includes Full Functionality and 200 additional exercises. A user who already owns Full Functionality may instead purchase the additional library for $37.99 US, which is $2.00 less than the Full Library purchase. These purchases do not automatically renew. Prices shown by Apple App Store or Google Play at checkout control and may vary by location, currency, taxes, or store settings.
 
-Apple or Google processes the payment and handles refund requests under its store policies and applicable law. Awakened Fitness does not control the store’s refund decision. Deleting your Fitness Genie account does not itself issue a refund. You may need to restore an eligible store purchase if you later use another Fitness Genie account.
+Apple or Google processes the payment and handles refund requests under its store policies and applicable law. Awakened Fitness does not control the store’s refund decision. Clearing app data does not itself issue a refund. To restore an eligible purchase, use the same Apple or Google store account used for the purchase.
 
 ## 8. Third-party services
 
 The Service may connect to or link to Google Drive, YouTube, Apple, Google Play, RevenueCat, and other third-party services. Your use of those services is governed by their terms and privacy policies. We do not control their availability, content, or data practices.
 
-Videos already stored in your Google Drive remain there when you delete your Fitness Genie account. PDFs or other files you export or share may also remain with the destination or recipient.
+Videos already stored in your Google Drive remain there when you disconnect Drive or clear app data. PDFs or other files you export or share may also remain with the destination or recipient.
 
 ## 9. Availability and changes
 
 We work to maintain the Service but do not promise uninterrupted or error-free availability. We may change, suspend, or discontinue a feature when reasonably necessary. We will provide notice of material changes to these Terms when required by law; otherwise, the updated Terms will be posted here with a revised effective date.
 
-## 10. Account deletion and termination
+## 10. App data removal and termination
 
-You may delete your account in **Settings → Delete account** or follow the web request instructions in our [account-deletion page](ACCOUNT_DELETION.md). Deletion removes your Fitness Genie account and app data on the device where you make the request. It does not delete videos in your Google Drive, files you shared elsewhere, or store transaction records. See our [Privacy Policy](PRIVACY_POLICY.md) for details.
+You may clear Fitness Genie data on the current device and disconnect Google Drive in **Settings → Delete app data**. This removes the app’s local client, workout, image, and queued-video data from that device and removes the saved Drive connection record from our API. The app also asks Google to revoke the Drive token. This does not delete videos already stored in your Google Drive, files you shared elsewhere, or purchase records held by Apple, Google, or RevenueCat. See our [Privacy Policy](https://artificersoftware76.github.io/fitness-genie-privacy/privacy/) for details.
 
 We may suspend or terminate access for a material violation of these Terms, to address security or legal concerns, or when we discontinue the Service. Sections that by their nature should continue—including intellectual-property, disclaimers, liability limits, and dispute terms—will continue after termination.
 
